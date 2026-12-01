@@ -1,8 +1,23 @@
-[
-  { "id": 1, "name": "Bunna" },
-  { "id": 2, "name": "Santik" },
-  { "id": 3, "name": "Lin" },
-  { "id": 4, "name": "Sok" },
-  { "id": 5, "name": "Channa" }
-  
-]
+{
+  "weekday": [
+    { "id": 1, "name": "Bunna" },
+    { "id": 2, "name": "Santik" },
+    { "id": 3, "name": "Lin" },
+    { "id": 4, "name": "Sok" },
+    { "id": 5, "name": "Channa" }
+  ],
+  "group1": [
+    { "id": 1, "name": "Santik" },
+    { "id": 2, "name": "Bunna" },
+    { "id": 3, "name": "Kan" },
+    { "id": 4, "name": "Somnang" },
+    { "id": 5, "name": "ROTH" }
+  ],
+  "group2": [
+    { "id": 1, "name": "Lin" },
+    { "id": 2, "name": "Channa" },
+    { "id": 3, "name": "Nhem" },
+    { "id": 4, "name": "Vichhika" },
+    { "id": 5, "name": "PrakVann" }
+  ]
+}

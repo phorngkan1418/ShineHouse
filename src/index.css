@@ -1,1 +1,128 @@
 @import "tailwindcss";
+
+:root {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+:lang(km) {
+  font-family: "Noto Sans Khmer", "Khmer UI", "Leelawadee UI", system-ui, sans-serif;
+}
+
+.calendar-app {
+  --page: #eef3f5;
+  --surface: #fff;
+  --subtle: #f4f7f8;
+  --line: #dbe5e9;
+  --ink: #172d35;
+  --secondary: #51656e;
+  --outside: #677b83;
+  --accent: #0f6259;
+  --accent-hover: #094a43;
+  --accent-ink: #fff;
+  --accent-soft: #dcf2eb;
+  --accent-text: #0c5b52;
+  --focus: #0d766b;
+  background: var(--page);
+  color: var(--ink);
+}
+
+.calendar-app[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #101b21;
+  --surface: #18272f;
+  --subtle: #1d3038;
+  --line: #314650;
+  --ink: #eaf3f5;
+  --secondary: #acc0c9;
+  --outside: #92aab4;
+  --accent: #9de2d0;
+  --accent-hover: #bbefdf;
+  --accent-ink: #123a32;
+  --accent-soft: #203f3c;
+  --accent-text: #a7e9d7;
+  --focus: #8cdcc7;
+}
+
+.calendar-panel,
+.meal-dialog,
+.control {
+  border-color: var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.language-switch,
+.weekdays,
+.meal-card {
+  border-color: var(--line);
+  background: var(--subtle);
+}
+
+.muted,
+.weekday,
+.language-option {
+  color: var(--secondary);
+}
+
+.calendar-app button:enabled {
+  cursor: pointer;
+}
+
+.accent-soft,
+.weekday[data-today="true"],
+.calendar-cell[data-today="true"] {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.language-option:hover,
+.control:hover:enabled,
+button.calendar-cell:hover {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.primary-control,
+.language-switch input:checked + .language-option,
+.calendar-cell[data-today="true"] .day-number {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.primary-control:hover {
+  background: var(--accent-hover);
+}
+
+.calendar-app button:focus-visible,
+.language-switch input:focus-visible + .language-option {
+  position: relative;
+  z-index: 1;
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.calendar-app .calendar-cell:focus-visible {
+  outline-offset: -3px;
+}
+
+.calendar-cell {
+  border-color: var(--line);
+}
+
+.calendar-cell[data-off="true"]:not([data-today="true"]),
+.calendar-cell[data-outside="true"]:not([data-today="true"]) {
+  background: var(--subtle);
+  color: var(--outside);
+}
+
+.calendar-cell[data-saturday="true"]:not([data-today="true"]) {
+  color: var(--accent-text);
+}
+
+.calendar-cell:nth-child(7n) {
+  border-right: 0;
+}
+
+.calendar-cell:nth-last-child(-n + 7) {
+  border-bottom: 0;
+}
